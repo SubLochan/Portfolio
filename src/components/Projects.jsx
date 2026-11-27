@@ -102,6 +102,32 @@ const Projects = () => {
             </div>
           </div>
 
+
+          <div className="project-card glass-panel reveal">
+            <div className="project-img-wrapper">
+              <div className="platform-card web">
+                <i className="fa-solid fa-shield-halved"></i> AI / Security
+              </div>
+              <img src="/assets/AdwareGuard.png" alt="AdwareGuard" className="project-img"
+                onError={(e) => { e.target.src = 'https://images.unsplash.com/photo-1555949963-aa79dcee981c?auto=format&fit=crop&w=800&q=80'; }} />
+            </div>
+            <div className="project-content">
+              <h3>AdwareGuard (2025 - 2026)</h3>
+              <p>Multimodal Transformer-based Android adware &amp; malware classifier trained on 73,109 APKs across five public datasets. Uses a 360-dimensional feature vector with an attention-based explainability layer that flags risky permissions and aggressive ad networks. Achieved 96.8% accuracy and 0.987 ROC-AUC.</p>
+              <div className="tags">
+                <span className="tag">Python</span>
+                <span className="tag">ReactJS</span>
+                <span className="tag">FT-Transformer</span>
+                <span className="tag">Explainable AI</span>
+              </div>
+              <div className="project-links-row">
+                <a href="https://github.com/LochanDev/AdwareGuard" target="_blank" rel="noreferrer" className="project-btn">
+                  <i className="fa-brands fa-github"></i> Repository
+                </a>
+              </div>
+            </div>
+          </div>
+
         </div>
       </div>
 
