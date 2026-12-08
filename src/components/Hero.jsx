@@ -32,10 +32,10 @@ const Hero = () => {
               <span className="comment">// Initializing System Protocol...</span><br /><br />
               <span className="keyword">class</span> <span className="variable">Developer</span> {'{'}<br />
               &nbsp;&nbsp;String name = <span className="string">"Sublari Lochan"</span>;<br />
-              &nbsp;&nbsp;String[] coreStack = {'{'}<span className="string">"Java"</span>, <span className="string">"Unreal Engine 5"</span>, <span className="string">"Spring Boot"</span>{'}'};<br />
+              &nbsp;&nbsp;String[] coreStack = {'{'}<span className="string">"Java"</span>, <span className="string">"Unreal Engine 5"</span>, <span className="string">"ReactJS"</span>,<span className="string">"Web Fundamentals"</span>,<span className="string">"MySQL"</span>,<span className="string">"Oracle"</span>,<span className="string">"Spring Boot"</span>,<span className="string">"PostgreSQL"</span> ,<span className="string">"Kotlin with Jetpack Compose"</span>{'}'};<br />
               <br />
               &nbsp;&nbsp;<span className="keyword">public</span> <span className="keyword">void</span> <span className="variable">execute</span>() {'{'}<br />
-              &nbsp;&nbsp;&nbsp;&nbsp;System.out.println(<span className="string">"Architecting robust systems..."</span>);<br />
+              &nbsp;&nbsp;&nbsp;&nbsp;System.out.println(<span className="string">"Architecting robust & Component based systems..."</span>);<br />
               &nbsp;&nbsp;{'}'}<br />
               {'}'}
             </code>

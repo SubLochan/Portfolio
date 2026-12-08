@@ -23,6 +23,7 @@ const Projects = () => {
               <h3>Telecom Comparator (2026)</h3>
               <p>Full-stack web application orchestrating secure APIs via Spring Boot and PostgreSQL. Deployed seamlessly to Render with complete CI/CD setup.</p>
               <div className="tags">
+                <span className="tag">ReactJS</span>
                 <span className="tag">Spring Boot</span>
                 <span className="tag">PostgreSQL</span>
                 <span className="tag">Render</span>
@@ -50,7 +51,7 @@ const Projects = () => {
               <h3>Spare-Parts Inventory System (2026)</h3>
               <p>Full-stack web application orchestrating secure REST APIs via Spring Boot and PostgreSQL, with JWT-based authentication and role-based access control. </p>
               <div className="tags">
-                <span className="tag">React</span>
+                <span className="tag">ReactJS</span>
                 <span className="tag">Spring Boot</span>
                 <span className="tag">Netlify</span>
                 <span className="tag">Render</span>
@@ -234,7 +235,7 @@ const Projects = () => {
               <h3>Rabbit Rush (2026)</h3>
               <p>RabbitRush is a fast‑paced 2D adventure where a brave rabbit collects carrots while overcoming challenging levels.</p>
               <div className="tags">
-                <span className="tag">React</span>
+                <span className="tag">ReactJS</span>
                 <span className="tag">Vite</span>
                 <span className="tag">JavaScript</span>
                 <span className="tag">Netlify</span>
